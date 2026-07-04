@@ -1,0 +1,15 @@
+pair,ref_csv,cur_csv,q0_tx_mm,q0_ty_mm,q0_theta_cw,tx_mm,ty_mm,theta_cw,iterations,time_ms,converged
+Pose0,PoseA0.csv,PoseA1.csv,0.0,150.0,10,-4.0054,152.0938,10.2214,3,39.28,True
+Pose1,PoseA1.csv,PoseA2.csv,0.0029,149.9993,10,-2.7409,149.8942,9.9172,2,26.34,True
+Pose2,PoseA2.csv,PoseA3.csv,-0.0015,149.9953,10,-2.4307,145.6105,9.7023,3,35.9,True
+Pose3,PoseA3.csv,PoseA4.csv,0.0019,149.9967,10,-2.7788,150.7475,10.7802,3,76.33,True
+Pose4,PoseA4.csv,PoseA5.csv,-0.0007,150.0037,10,-4.5523,150.8648,9.936,2,25.29,True
+Pose5,PoseA5.csv,PoseA6.csv,0.0007,150.0037,10,-4.1441,148.585,10.5719,2,26.58,True
+Pose6,PoseA6.csv,PoseA7.csv,-0.0019,149.9967,10,-4.6173,150.8554,10.2436,2,25.43,True
+Pose7,PoseA7.csv,PoseA8.csv,0.0015,149.9953,-10,-6.8904,150.0198,-11.0465,3,41.08,True
+Pose8,PoseA8.csv,PoseA9.csv,-0.0019,149.9967,-10,-6.2822,150.5499,-9.6877,3,41.42,True
+Pose9,PoseA9.csv,PoseA10.csv,0.0007,150.0037,-10,-5.3149,149.4922,-10.5625,2,27.33,True
+Pose10,PoseA10.csv,PoseA11.csv,-0.0084,149.9973,-10,-4.2371,149.2038,-9.5062,2,28.85,True
+Pose11,PoseA11.csv,PoseA12.csv,-0.0031,150.0054,-10,-6.8618,145.4071,-6.8983,3,42.11,True
+Pose12,PoseA12.csv,PoseA13.csv,0.0079,149.9987,-10,-9.9336,149.4122,-13.1044,4,59.33,True
+Pose13,PoseA13.csv,PoseA14.csv,-0.0069,149.9976,-10,-3.4658,153.281,-9.7936,2,25.58,True
